@@ -2,10 +2,8 @@
  *  Philip Cali <philip.cali@gmail.com>
  *  Nathan Hamblen <nathan@technically.us>
  *  Paul Butcher <paul@paulbutcher.com>
- *  Nathan Hamblen <nathanh@meetup.com>
  *  Kevin Hester <kevin@ridemission.com>
  *  Mark Harrah <dmharrah@gmail.com>
- *  steve918 <osborn.steven@gmail.com> 
  *  Tim Gilbert <timgilbert@gmail.com>
  *  Matthew Willis <appamatto@gmail.com>
  *  James Brechtel <jbrechtel@gmail.com>
