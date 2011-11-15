@@ -56,5 +56,7 @@ To stop the emulator:
 
     > android:emulator-stop
 
-[Android emulator]: http://developer.android.com/guide/developing/tools/emulator.html
+[sbt]: https://github.com/harrah/xsbt/wiki
 [giter8]: https://github.com/n8han/giter8#readme
+[Android SDK]: http://developer.android.com/sdk/index.html
+[Android emulator]: http://developer.android.com/guide/developing/tools/emulator.html
