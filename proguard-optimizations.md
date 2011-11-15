@@ -12,8 +12,8 @@ optimization options in your project like this:
   lazy val someOptimizedProject = Project(
     id = ...,
     ...
-    settings = ... ++ inConfig(Android)(
-        proguardOptimizations := Seq(
+    settings = ... ++ Seq(
+        proguardOptimizations in Android := Seq(
           "-optimizationpasses 8",
           "-dontpreverify",
           "-allowaccessmodification",
