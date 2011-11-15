@@ -18,13 +18,6 @@ This will prompt you to customize a few values (press enter to accept
 defaults), then create the project structure and all needed files plus
 skeleton tests, specs and activities.
 
-Since this plugin is currently not released you'll have to first build and
-install it locally by performing the following as described in the "Hacking on the plugin" section.
-
-    $ git clone git://github.com/jberkel/android-plugin.git
-    $ cd android-plugin
-    $ sbt publish-local
-
 Then, to build the Android package:
 
     $ cd <your app name>
@@ -33,8 +26,11 @@ Then, to build the Android package:
 
     > android:package-debug
 
+Start an emulator (if not already running)
+
+    > android:emulator-start <my_avd>  # use <tab> to get a list of avds
+
 To install and start the main activity in the [Android Emulator][]
-(must already be running):
 
     > android:start-emulator
 
