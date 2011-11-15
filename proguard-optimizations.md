@@ -1,4 +1,4 @@
-## ProGuard optimizations
+# ProGuard optimizations
 
 The plugin allows to run ProGuard optimizations on your classes. This
 might improve the performance of your application dramatically, but also

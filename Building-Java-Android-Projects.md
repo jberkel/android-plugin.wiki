@@ -1,4 +1,4 @@
-##Building Java Android projects with sbt
+# Building Java Android projects
 
 If you don't use Scala yet and want to use the plugin to build your existing
 Java app you can do by adding the `PlainJavaProject.settings` to your settings:

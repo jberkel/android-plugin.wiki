@@ -7,4 +7,4 @@
  5. [[ProGuard optimizations]]
  6. [[DDMS integration]]
  7. [[Building Java Android projects]]
- 8. [[Building Android NDK projects]]
+ 8. [[Building NDK projects]]

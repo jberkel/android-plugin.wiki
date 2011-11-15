@@ -1,4 +1,4 @@
-##Building Android NDK projects
+# Building NDK projects
 
 There is some basic NDK support in the android-plugin.
 For now, it doesn't do anything else than call ndk-build during compilation

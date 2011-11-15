@@ -1,4 +1,4 @@
-##Android manifest files
+# Android manifest generation
 
 If you would like your AndroidManifest.xml file to automatically inherit
 versionName and versionCode from your SBT project, add the

@@ -1,4 +1,4 @@
-## DDMS support
+# DDMS integration
 
 ### Getting screenshots
 

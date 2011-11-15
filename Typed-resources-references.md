@@ -1,4 +1,4 @@
-##Typed resources references
+# Typed resources references
 
 As an enhancement to the Android build process, this plugin can
 generate typed references to application layout elements. To enable,

@@ -1,4 +1,4 @@
-##Scala Versions
+# Scala Versions
 
 The version of Scala that sbt compiles your project against is
 configured in the `scalaVersion` property in the
