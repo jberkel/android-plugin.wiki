@@ -1,5 +1,8 @@
 # Getting started
 
+The basic requirements are obviously [sbt][] (0.11.1+) and the
+[Android SDK][] (`brew install sbt android-sdk` when using [homebrew][] on OSX).
+
 Using a [giter8][] template is the easiest way to create a new
 project that uses the plugin. If you don't have giter8 installed:
 
