@@ -1,7 +1,7 @@
 # Github integration
 
 You can upload the apk files directly to github's file section, just set your
-github username in `~/.gitconfig`
+github username in `~/.gitconfig`:
 
     [github]
         user = jberkel
