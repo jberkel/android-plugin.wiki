@@ -25,12 +25,12 @@ here's a quick match to the important things:
 
 All settings and tasks are placed in the `Android` config, so be sure to
 override the settings in the appropriate scope. For example, to override the 
-`skipProguard` setting you must do it the following way:
+`useProguard` setting you must do it the following way:
 
 ```scala
 import AndroidKeys._
 
-skipProguard in Android := true
+useProguard in Android := false
 ```
 
 Every setting and task used in the plugin can be found in `AndroidKeys`, akin to 
