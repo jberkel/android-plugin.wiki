@@ -9,4 +9,5 @@
  7. [[Building Java Android projects]]
  8. [[Building NDK projects]]
  9. [[Github integration]]
- 10. [[Contributors]]
+ 10. [[Projects using sbt-android-plugin]]
+ 11. [[Contributors]]
