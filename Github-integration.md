@@ -24,6 +24,6 @@ Then, from the sbt console:
     > android:github-upload
     [info] uploading to https://github.s3.amazonaws.com/
 
-To delete the current version from gitub:
+To delete the current version from github:
 
     > android:github-delete
