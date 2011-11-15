@@ -10,7 +10,7 @@ to fetch dependencies. For more information, see the sbt documentation
 on [cross-building][].
 
 Please note that Scala 2.9.1 currently causes some problem when installing some
-apks - see the Scala bug [SI-4620][] and the [SI-4620-discussion][discussion] on
+apks - see the Scala bug [SI-4620][] and the [discussion][SI-4620-discussion] on
 the mailing list.
 
 

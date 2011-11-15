@@ -1,4 +1,4 @@
-## [sbt-android-plugin][]
+## sbt-android-plugin
 
  1. [[Getting started]]
  2. [[Scala versions]]
