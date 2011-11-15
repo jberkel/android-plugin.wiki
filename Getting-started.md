@@ -1,7 +1,8 @@
 # Getting started
 
 The basic requirements are obviously [sbt][] (0.11.1+) and the
-[Android SDK][] (`brew install sbt android-sdk` when using [homebrew][] on OSX).
+[Android SDK][] (`brew install sbt android-sdk` when using
+[homebrew][] on OSX).
 
 Using a [giter8][] template is the easiest way to create a new
 project that uses the plugin. If you don't have giter8 installed:
@@ -58,5 +59,6 @@ To stop the emulator:
 
 [sbt]: https://github.com/harrah/xsbt/wiki
 [giter8]: https://github.com/n8han/giter8#readme
+[homebrew]: http://mxcl.github.com/homebrew/
 [Android SDK]: http://developer.android.com/sdk/index.html
 [Android emulator]: http://developer.android.com/guide/developing/tools/emulator.html
