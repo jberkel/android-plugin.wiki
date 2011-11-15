@@ -12,10 +12,12 @@ password in the environment variable `GITHUB_PASSWORD` (subject to change).
 You'll need to add `Github.settings` to your
 configuration in `build.scala`:
 
-    settings = General.androidFullProjectSettings ++ Github.settings ++ Seq (
-      ...
-      githubRepo in Android := "github-repo-name"
-    )
+```scala
+settings = General.androidFullProjectSettings ++ Github.settings ++ Seq (
+  ...
+  githubRepo in Android := "github-repo-name"
+)
+```
 
 Then, from the sbt console:
 
