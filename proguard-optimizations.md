@@ -2,8 +2,7 @@
 
 The plugin allows to run ProGuard optimizations on your classes. This
 might improve the performance of your application dramatically, but also
-break it easily. By default, the application is only shrinked by ProGuard,
-but not optimized.
+break it easily. By default, ProGuard shrinks and optimizes the application.  
 
 If you want to apply optimizations, you specify ProGuard
 optimization options in your project like this:
