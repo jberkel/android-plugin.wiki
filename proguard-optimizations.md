@@ -2,7 +2,7 @@
 
 The plugin allows to run ProGuard optimizations on your classes. This
 might improve the performance of your application dramatically, but also
-break it easily. By default, ProGuard shrinks and optimizes the application.  
+break it easily. By default, ProGuard shrinks and optimizes the application.  To skip optimization, add the `-dontoptimize` flag to the `proGuardOptimizations` `val`.
 
 If you want to apply optimizations, you specify ProGuard
 optimization options in your project like this:
@@ -13,10 +13,10 @@ optimization options in your project like this:
     ...
     settings = ... ++ Seq(
         proguardOptimizations in Android := Seq(
-          "-optimizationpasses 8",
-          "-dontpreverify",
-          "-allowaccessmodification",
-          "-optimizations !code/simplification/arithmetic"
+          &quot;-optimizationpasses 8&quot;,
+          &quot;-dontpreverify&quot;,
+          &quot;-allowaccessmodification&quot;,
+          &quot;-optimizations !code/simplification/arithmetic&quot;
         )
     )
   )
