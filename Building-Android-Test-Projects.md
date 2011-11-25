@@ -2,7 +2,7 @@
 ## Under construction (please feel free to fix this up)
 Put your Android test code in {project dir}/tests/src/main/(scala, java, AndroidManifest.xml, assets, res, etc.)  To build the tests, use ```sbt tests/android:package-debug```
 
-Edit your project/build.scala to add the following missing lines as needed:
+Edit your ```project/build.scala``` to add the following missing lines as needed:
 
 ```
 ...
