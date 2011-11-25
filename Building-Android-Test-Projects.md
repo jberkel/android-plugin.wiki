@@ -1,5 +1,5 @@
-# Under Development
-
+# Building Android Test Projects
+## Under construction (please feel free to fix this up)
 Put your Android test code in {project dir}/tests/src/main/(scala, java, AndroidManifest.xml, assets, res, etc.)  To build the tests, use ```sbt tests/android:package-debug```
 
 To avoid a circular dependency error like this, follow the below instructions:
