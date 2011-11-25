@@ -18,4 +18,5 @@ Thanks to [this thread](https://groups.google.com/d/msg/scala-on-android/L8koGAy
       libraryDependencies += "com.jayway.android.robotium" % "robotium-solo" % "2.4", // If you're using Robotium
       libraryDependencies += "junit" % "junit" % "3.8.2",
       ...
-  ) dependsOn main```
+  ) dependsOn main
+```
