@@ -16,9 +16,13 @@ Edit your ```project/build.scala``` to add the following missing lines as needed
 
 To build the tests and run them on a device, try:
 
-```adb android:package-debug android:install-device tests/android:package-debug tests/android:install-device tests/android:test-device```
+```
+adb android:package-debug android:install-device tests/android:package-debug tests/android:install-device tests/android:test-device
+```
 
 Or to use the emulator:
 
-```adb android:package-debug android:install-emulator tests/android:package-debug tests/android:install-emulator tests/android:test-emulator```
+```
+adb android:package-debug android:install-emulator tests/android:package-debug tests/android:install-emulator tests/android:test-emulator
+```
 
