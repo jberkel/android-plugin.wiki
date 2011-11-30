@@ -1,7 +1,6 @@
-
 **Note: only applies to 0.6.1-SNAPSHOT **
 
-You can optionally cache passwords - two tasks make use of this: github-upload/delete and jarsigner.
+You can optionally cache passwords - two tasks make use of this: `android:github-upload/delete` and `android:sign-release`.
 
 ```
 settings = General.androidFullProjectSettings ++ PasswordManager.settings ++ Seq (
