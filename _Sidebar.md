@@ -10,5 +10,6 @@
  8. [[Building NDK projects]]
  9. [[Github integration]]
  10. [[Building Android Test Projects]]
- 11. [[Projects using sbt-android-plugin]]
- 12. [[Contributors]]
+ 11. [[Password Manager]]
+ 12. [[Projects using sbt-android-plugin]]
+ 13. [[Contributors]]
