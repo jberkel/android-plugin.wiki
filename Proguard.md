@@ -1,8 +1,25 @@
-# ProGuard optimizations
+# ProGuard
+
+## Config
+
+You can add additional config parameters with the setting `proguardOption':
+
+```scala
+
+  settings = ... ++ Seq(
+    proguardOption in Android := Seq(
+      "-keep class com.foo.Bar"
+    )
+  )
+```
+
+## Optimisation
 
 The plugin allows to run ProGuard optimizations on your classes. This
 might improve the performance of your application dramatically, but also
-break it easily. By default, ProGuard shrinks and optimizes the application.  To skip optimization, add the `-dontoptimize` flag to the `proGuardOptimizations` `val`.
+break it easily. By default, ProGuard shrinks and optimizes the application.
+To skip optimization, add the `-dontoptimize` flag to the
+`proGuardOptimizations` `val`.
 
 If you want to apply optimizations, you specify ProGuard
 optimization options in your project like this:

@@ -4,7 +4,7 @@
  2. [[Scala versions]]
  3. [[Android Manifest generation]]
  4. [[Typed resources references]]
- 5. [[ProGuard optimizations]]
+ 5. [[ProGuard]]
  6. [[DDMS integration]]
  7. [[Building Java Android projects]]
  8. [[Building NDK projects]]
