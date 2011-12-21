@@ -2,7 +2,7 @@
 
 ## Config
 
-You can add additional config parameters with the setting `proguardOption':
+You can add additional config parameters with the setting `proguardOption`:
 
 ```scala
 
