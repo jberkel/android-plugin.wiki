@@ -13,10 +13,10 @@ optimization options in your project like this:
     ...
     settings = ... ++ Seq(
         proguardOptimizations in Android := Seq(
-          &quot;-optimizationpasses 8&quot;,
-          &quot;-dontpreverify&quot;,
-          &quot;-allowaccessmodification&quot;,
-          &quot;-optimizations !code/simplification/arithmetic&quot;
+          "-optimizationpasses 8",
+          "-dontpreverify",
+          "-allowaccessmodification",
+          "-optimizations !code/simplification/arithmetic"
         )
     )
   )
