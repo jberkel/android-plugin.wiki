@@ -11,5 +11,6 @@
  9. [[Github integration]]
  10. [[Building Android Test Projects]]
  11. [[Password Manager]]
- 12. [[Projects using sbt-android-plugin]]
- 13. [[Contributors]]
+ 12. [[Releasing to the Android Market]]
+ 13. [[Projects using sbt-android-plugin]]
+ 14. [[Contributors]]
