@@ -1,4 +1,6 @@
-#GENERATE A KEY#
+#Releasing to the Android Market#
+
+##Generate a key##
 
 First of all, you need to sign your app. For this, you will need a private key. You can generate one using the keytool program which is supplied with the JDK, as follows:
 
@@ -14,7 +16,7 @@ Also, remember the alias that you choose on the command-line. You'll need it in 
 
 For more information about keys and signing, see the [Android Developers site](http://developer.android.com/guide/publishing/app-signing.html).
 
-#UPDATE YOUR BUILD SCRIPT#
+##Update your build script##
 
 Next, you have to update your build script, which is located in `project/build.scala`. Find the line:
 
@@ -30,7 +32,7 @@ keyalias in Android := "alias_name",
 
 If you used a different alias_name when generating the keystore, modify this line accordingly. If you still have an open SBT session at this point: exit and restart, because it doesn't refresh your new build settings automatically.
 
-#PREPARE YOUR RELEASE#
+##Prepare your release##
 
 In SBT's interactive prompt, run the following commands:
 
@@ -41,7 +43,7 @@ Note: your password will be displayed in plain text on your screen, so don't do 
 
 In the text that `android:prepare-market` outputs to the console, you will see the path to the APK file that you can upload to the Android market. It's in the `target/` folder and it ends with `-market.apk`.
 
-#RELEASE YOUR RELEASE#
+##Release your release##
 
 Now that you have a properly signed APK file, you can release your app. Go to [Android Developer Console](http://market.android.com/publish) and follow the instructions from there.
 
