@@ -53,6 +53,16 @@ Once the app is uploaded, it's available (almost) immediately, although it might
 
 And that's it! You are now able to publish your app in the Android Market!
 
+##Updating your app##
+
+So, your app has been on the Market for some time, and you're ready to release version 2. Awesome! Here's how you do it.
+
+* Write version 2, obviously.
+* Next, you should enable automatic [[Android Manifest generation]] if you haven't done so already.
+* Bump the `version` and `versionCode` settings. Remember that `versionCode` is for internal use only and must increase by at least one, each time you release. `version` is the number that users may see, and could even remain the same (although I don't recommend that).
+* Then, re-build and sign your app as described above, and upload it!
+
+
 &nbsp;
 
 &nbsp;
