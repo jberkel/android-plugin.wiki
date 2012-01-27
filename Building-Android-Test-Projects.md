@@ -32,3 +32,9 @@ Or to use the emulator:
 sbt android:package-debug android:install-emulator tests/android:package-debug tests/android:install-emulator tests/android:test-emulator
 ```
 
+and its alias:
+
+```
+alias instrumentEmulator = ;android:package-debug;android:install-emulator;tests/android:package-debug;tests/android:install-emulator tests/android:test-emulator;
+```
+
