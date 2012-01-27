@@ -20,6 +20,12 @@ To build the tests and run them on a device, try:
 sbt android:package-debug android:install-device tests/android:package-debug tests/android:install-device tests/android:test-device
 ```
 
+You can alias the above in the shell with the below:
+
+```
+ alias instrument = ;android:package-debug;android:install-device;tests/android:package-debug;tests/android:install-device;tests/android:test-device;
+```
+
 Or to use the emulator:
 
 ```
