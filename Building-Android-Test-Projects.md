@@ -38,3 +38,4 @@ and its alias:
 alias instrumentEmulator = ;android:package-debug;android:install-emulator;tests/android:package-debug;tests/android:install-emulator tests/android:test-emulator;
 ```
 
+As far as actually _running_ the tests, good luck with that.  I've been unsuccessful.  See the (unanswered) [stack overflow question](http://stackoverflow.com/q/8280880/403455).
