@@ -8,6 +8,7 @@
  6. [[DDMS integration]]
  7. [[Building Java Android projects]]
  8. [[Building NDK projects]]
+ 8. [[Building Android Library projects]]
  9. [[Github integration]]
  10. [[Building Android Test Projects]]
  11. [[Password Manager]]
