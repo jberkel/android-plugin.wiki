@@ -9,3 +9,4 @@ libraryDependencies ++= Seq(
 
 Apklibs will then be automatically downloaded and extracted to `target/scala-2.x.y`.
 
+See https://gist.github.com/1709186/ for a sample project.
