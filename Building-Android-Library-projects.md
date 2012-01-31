@@ -1,6 +1,8 @@
 Add you apklib dependencies like so:
 
 ```
+resolvers += "ActionBarSherlock snapshots" at  "http://r.jakewharton.com/maven/snapshot/"
+
 libraryDependencies ++= Seq(
     "com.actionbarsherlock" % "library" % "4.0.0-SNAPSHOT" artifacts(Artifact("library", "apklib", "apklib")),
     "android" % "compatibility-v4" % "r3-SNAPSHOT"
