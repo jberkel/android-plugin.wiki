@@ -1,4 +1,4 @@
-Add you apklib dependencies like so:
+Add your apklib dependencies like so:
 
 ```
 resolvers += "ActionBarSherlock snapshots" at  "http://r.jakewharton.com/maven/snapshot/"
