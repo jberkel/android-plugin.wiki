@@ -15,3 +15,7 @@ object AndroidBuild extends Build {
 
 This will change the defaults to the directory structure expected by Android's
 `build.xml` file and skip the Proguard optimisation step.
+
+See [sms-backup-plus](https://github.com/jberkel/sms-backup-plus) for an example project.
+
+
