@@ -7,9 +7,7 @@ You can add additional config parameters with the setting `proguardOption`:
 ```scala
 
   settings = ... ++ Seq(
-    proguardOption in Android := Seq(
-      "-keep class com.foo.Bar"
-    )
+    proguardOption in Android := "-keep class com.foo.Bar"
   )
 ```
 
