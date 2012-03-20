@@ -53,6 +53,23 @@ To stop the emulator:
 
     > android:emulator-stop
 
+## Add plugin to an existing project
+
+Add the following to `project/plugins.sbt`:
+
+### Released version
+
+    resolvers += Resolver.url("scalasbt releases", new URL("http://scalasbt.artifactoryonline.com/scalasbt/sbt-plugin-releases"))(Resolver.ivyStylePatterns)
+ 
+    addSbtPlugin("org.scala-sbt" % "sbt-android-plugin" % "0.6.1") 
+
+### Snapshot version
+
+    resolvers += Resolver.url("scalasbt snapshots", new URL("http://scalasbt.artifactoryonline.com/scalasbt/sbt-plugin-snapshots"))(Resolver.ivyStylePatterns)
+ 
+    addSbtPlugin("org.scala-sbt" % "sbt-android-plugin" % "0.6.2-SNAPSHOT") 
+
+
 [sbt]: https://github.com/harrah/xsbt/wiki
 [giter8]: https://github.com/n8han/giter8#readme
 [homebrew]: http://mxcl.github.com/homebrew/
