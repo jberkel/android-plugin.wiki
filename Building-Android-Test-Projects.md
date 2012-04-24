@@ -4,7 +4,7 @@ Put your Android test code in {project dir}/tests/src/main/(scala, java, Android
 
 Edit your ```project/build.scala``` to add the following missing lines as needed:
 
-```
+```scala
 ...
  settings = General.settings ++ AndroidTest.androidSettings ++ Seq(
       name := "MyScalaProjectTest", // You need to name your test project differently to avoid a circular dependency error
