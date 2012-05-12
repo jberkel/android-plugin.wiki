@@ -22,6 +22,7 @@ Then, to build the Android package:
 
     $ cd <your app name>
     $ export ANDROID_HOME=/path/to/sdk # or ANDROID_SDK_{HOME,ROOT}
+    $ sbt 'gen-idea no-classifiers' compile # to generate IntelliJ specific configuration
     $ sbt # enter sbt's interactive mode
 
     > android:package-debug
@@ -68,6 +69,15 @@ Add the following to `project/plugins.sbt`:
     resolvers += Resolver.url("scalasbt snapshots", new URL("http://scalasbt.artifactoryonline.com/scalasbt/sbt-plugin-snapshots"))(Resolver.ivyStylePatterns)
  
     addSbtPlugin("org.scala-sbt" % "sbt-android-plugin" % "0.6.2-SNAPSHOT") 
+
+### Additional configuration for IntelliJ IDEA (tested on 11.1.1)
+
+you need to remove the first content root of the test module:
+http://cl.ly/1x3Y2i2Q1B2a0x083h1i (not sure why this gets added)
+
+then you need to adjust the android facet settings:
+http://cl.ly/3P3O0M0U3x3q2k1K0Q3R
+eventually it should look like this: http://cl.ly/3Y132C3c240I1t1S1c1f
 
 
 [sbt]: https://github.com/harrah/xsbt/wiki
