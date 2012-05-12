@@ -72,12 +72,17 @@ Add the following to `project/plugins.sbt`:
 
 ### Additional configuration for IntelliJ IDEA (tested on 11.1.1)
 
-you need to remove the first content root of the test module:
+Create initial IDEA config files (using https://github.com/mpeltonen/sbt-idea)
+
+    $ sbt 'gen-idea no-classifiers'
+
+Then you need to remove the first content root of the test module:
 http://cl.ly/1x3Y2i2Q1B2a0x083h1i (not sure why this gets added)
 
-then you need to adjust the android facet settings:
+Then you need to adjust the android facet settings:
 http://cl.ly/3P3O0M0U3x3q2k1K0Q3R
-eventually it should look like this: http://cl.ly/3Y132C3c240I1t1S1c1f
+
+Eventually it should look like this: http://cl.ly/3Y132C3c240I1t1S1c1f
 
 
 [sbt]: https://github.com/harrah/xsbt/wiki
