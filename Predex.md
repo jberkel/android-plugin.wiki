@@ -53,7 +53,7 @@ Predex stage is enables. APK file generated without Proguard. APK file based on 
 
 ## Proguard turned on
 
-	Predex stage is disabled while proguard is turned on. APK file generated with Proguard.
+Predex stage is disabled while proguard is turned on. APK file generated with Proguard.
 
 # Build project
 
