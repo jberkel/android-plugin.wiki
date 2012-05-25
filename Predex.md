@@ -45,11 +45,11 @@ Predex stage is disabled. APK file generated without Proguard
 
 ### dxOpt set to Some(Seq())
 
-Predex stage is disabled. APK file generated without Proguard. APK file based on “classes.dex” that contain only application classes from sbt 'android:class-directory'. All dependencies processes as external dex libraries and located at sbt 'android:classes-dex-path'/predex directory.
+Predex stage is enables. APK file generated without Proguard. APK file based on “classes.dex” that contain only application classes from sbt 'android:class-directory'. All dependencies processes as external dex libraries and located at sbt 'android:classes-dex-path'/predex directory.
 
 ### dxOpt set to Some(Seq(“regexp”, ...))
 
-Predex stage is disabled. APK file generated without Proguard. APK file based on “classes.dex” that contain application classes from sbt 'android:class-directory' directory AND dependencies that match out regular expression. All OTHER dependencies processes as external dex libraries and located at sbt 'android:classes-dex-path'/predex directory.
+Predex stage is enables. APK file generated without Proguard. APK file based on “classes.dex” that contain application classes from sbt 'android:class-directory' directory AND dependencies that match out regular expression. All OTHER dependencies processes as external dex libraries and located at sbt 'android:classes-dex-path'/predex directory.
 
 ## Proguard turned on
 
@@ -62,7 +62,7 @@ Predex stage is disabled. APK file generated without Proguard. APK file based on
 1. Upload pregenerated dex files located at sbt 'android:classes-dex-path'/predex directory to /data, if needed
 2. Upload created xml security handler template to /system/etc/permissions, if needed
 3. Reboot device if needed (predex libraries modified)
-4. Next we upload dex libraies to our real device or emulator
+4. Next we run APK to our real device or emulator
 
 > Make sure, that that XML file point to proper library location (/data by default).
 > By default all libraries located in /data directory. There are several reasons for such location: /data always accessible, /data located on EFS partition with POSIX file system object permission model, /data available early at boot process, and the last one is in normal environment /data directory contains no files, only directories.
