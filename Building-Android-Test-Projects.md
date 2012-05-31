@@ -59,19 +59,19 @@ I spent few hours (more than one) before setup my own test farm. So I hope that 
            +testFeatureB
            ....
 ```
-2. **copy** to folders testFutureNN production project **build.sbt** (or scala project definition) and **AndroidManifest.xml**
+2. **copy** to folders testFeatureNN production project **build.sbt** (or scala project definition) and **AndroidManifest.xml**
 3. **overwrite** sbt keys mainResPath, managedJavaPath, sourceDirectory, unmanagedBase(if needed), unmanagedSourceDirectories, .... For example
 ```
 unmanagedSourceDirectories in Compile <+= (baseDirectory) (_ / "../.." / "src" / "test" / "scala")
 ```
 You got an idea. So you point your test environment to original resources.
-4. **build** you project in testFutureNNN from original location. You build use AndroidManifest.xml in testFutureNNN directory. You may correct your manifests for each feature individually.
+4. **build** you project in testFeatureNNN from original location. You build use AndroidManifest.xml in testFeatureNNN directory. You may correct your manifests for each feature individually.
 
 _now you have mirror build system for your project in root directory_
 
 ### Upgrade your mirror to instrumentation environment
 
-5. **add** to build.sbt in testFutureNNN test library dependencies - scalatest, robotium, ...
+5. **add** to build.sbt in testFeatureNNN test library dependencies - scalatest, robotium, ...
 
 6. **add** to manifest
 ```
