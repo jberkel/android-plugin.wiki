@@ -153,3 +153,5 @@ or from sbt
 I spent only few minutes to write this, but I hope that you will save your time and be more efficient.
 
 _Native speakers, Please correct my fluent English and delete this string too ;-). Ezh_
+
+[Some examples with instrumentation tests: ScalaTest, Robotium, ActivityInstrumentationTestCase2, ...](https://github.com/ezh/android-DigiLib/tree/master/src/test/scala/org/digimead/digi/ctrl/lib)
