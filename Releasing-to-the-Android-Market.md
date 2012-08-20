@@ -39,7 +39,7 @@ In SBT's interactive prompt, run the following commands:
     android:package-release -- this will generate an unsigned, release-mode APK file.
     android:prepare-market -- this will generate a signed APK file, based on the one that was just generated.
 
-Note: your password will be displayed in plain text on your screen, so don't do this in a crowded room or anything.
+Note: your password will be displayed in plain text on your screen, so don't do this in a crowded room or anything. (If prepare-market fails with "sign-release: Nonzero exit value", try an alias without a '-')
 
 In the text that `android:prepare-market` outputs to the console, you will see the path to the APK file that you can upload to the Android market. It's in the `target/` folder and it ends with `-market.apk`.
 
