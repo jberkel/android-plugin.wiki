@@ -1,6 +1,6 @@
 # Getting started
 
-The basic requirements are obviously [sbt][] (0.11.2+) and the
+The basic requirements are obviously [sbt][] (0.12.0+) and the
 [Android SDK][] (`brew install sbt android-sdk` when using
 [homebrew][] on OSX).
 
@@ -12,7 +12,7 @@ project that uses the plugin. If you don't have giter8 installed:
 
 Now create a new project with one of the Android templates:
 
-    $ ~/bin/g8 jberkel/android-app             # sbt 0.11.2
+    $ ~/bin/g8 jberkel/android-app
 
 This will prompt you to customize a few values (press enter to accept
 defaults), then create the project structure and all needed files plus
