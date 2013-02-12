@@ -1,6 +1,6 @@
 Add your apklib dependencies like so:
 
-```
+```scala
 resolvers += "ActionBarSherlock snapshots" at  "http://r.jakewharton.com/maven/snapshot/"
 
 libraryDependencies ++= Seq(
