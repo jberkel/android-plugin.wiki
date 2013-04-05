@@ -23,7 +23,7 @@ sbt android:package-debug android:install-device tests/android:package-debug tes
 You can alias the above in the shell with the below:
 
 ```
- alias instrument = ;android:package-debug;android:install-device;tests/android:package-debug;tests/android:install-device;tests/android:test-device;
+ alias instrument = ;android:package-debug;android:install-device;tests/android:package-debug;tests/android:install-device;tests/android:test-device
 ```
 
 Or to use the emulator:
@@ -35,7 +35,7 @@ sbt android:package-debug android:install-emulator tests/android:package-debug t
 and its alias:
 
 ```
-alias instrumentEmulator = ;android:package-debug;android:install-emulator;tests/android:package-debug;tests/android:install-emulator tests/android:test-emulator;
+alias instrumentEmulator = ;android:package-debug;android:install-emulator;tests/android:package-debug;tests/android:install-emulator tests/android:test-emulator
 ```
 
 As far as actually _running_ the tests, good luck with that.  I've been unsuccessful.  See the (unanswered) [stack overflow question](http://stackoverflow.com/q/8280880/403455).
