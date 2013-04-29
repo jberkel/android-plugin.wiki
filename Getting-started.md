@@ -12,7 +12,7 @@ project that uses the plugin. If you don't have giter8 installed:
 
 Now create a new project with one of the Android templates:
 
-    $ ~/bin/g8 jberkel/android-app
+    $ ~/bin/g8 jberkel/android-app  # append '--branch snapshot' to use the snapshot version  
 
 This will prompt you to customize a few values (press enter to accept
 defaults), then create the project structure and all needed files plus
@@ -62,13 +62,13 @@ Add the following to `project/plugins.sbt`:
 
     resolvers += Resolver.url("scalasbt releases", new URL("http://scalasbt.artifactoryonline.com/scalasbt/sbt-plugin-releases"))(Resolver.ivyStylePatterns)
  
-    addSbtPlugin("org.scala-sbt" % "sbt-android-plugin" % "0.6.1") 
+    addSbtPlugin("org.scala-sbt" % "sbt-android-plugin" % "0.6.3") 
 
 ### Snapshot version
 
     resolvers += Resolver.url("scalasbt snapshots", new URL("http://scalasbt.artifactoryonline.com/scalasbt/sbt-plugin-snapshots"))(Resolver.ivyStylePatterns)
  
-    addSbtPlugin("org.scala-sbt" % "sbt-android-plugin" % "0.6.2-SNAPSHOT") 
+    addSbtPlugin("org.scala-sbt" % "sbt-android-plugin" % "0.6.3-20130429-SNAPSHOT") 
 
 ### Additional configuration for IntelliJ IDEA (tested on 11.1.1)
 
