@@ -1,6 +1,4 @@
-# Using native libraries
-
-While standard JARs are automatically picked up by SBT when they are in the `lib` folder at the root of the project, native libraries (`.so` files) should go to `src/main/libs` to be recognized by the plugin.
+_Note: While standard JARs are automatically picked up by SBT when they are in the `lib` folder at the root of the project, native libraries (`.so` files) should go to `src/main/libs` to be recognized by the plugin._
 
 # Building NDK projects
 
