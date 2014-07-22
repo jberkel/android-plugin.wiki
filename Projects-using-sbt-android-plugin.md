@@ -1,6 +1,6 @@
 * [gist-it](https://github.com/jberkel/gist-it)
 * [shouty](https://github.com/n8han/shouty)
-* [Zenroid](https://github.com/slashmili/zendroid)
+* [Zendroid](https://github.com/slashmili/zendroid)
 * [ReminderMail](https://github.com/jqno/remindermail)
 * [Android Scala Installer](https://github.com/jbrechtel/Android-Scala-Installer)
 * [DigiSSHD/DigiControl](http://github.com/ezh/android-component-DigiSSHD)
