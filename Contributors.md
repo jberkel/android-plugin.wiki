@@ -5,7 +5,6 @@
  * Mark Harrah <dmharrah@gmail.com>
  * Kevin Hester <kevin@ridemission.com>
  * James Brechtel <jbrechtel@gmail.com>
- * steve918 <osborn.steven@gmail.com>
  * Tim Gilbert <timgilbert@gmail.com>
  * Martin Kneissl <m.kneissl@dasgip.de>
  * aslak johannessen <aslak@nlink.no>
